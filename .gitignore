@@ -1,0 +1,30 @@
+# Build and test artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+.venv/
+
+# User-provided or generated artifacts
+*.ipa
+*.dylib
+*.bin
+*.npk
+*.log
+coverage.xml
+.coverage
+
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
+*.mobileprovision
+config.local.*
+
+# OS files
+.DS_Store
+Thumbs.db
