@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Eggy iOS Toolkit</title>
+  <desc id="desc">Original abstract toolkit mark with a 120 frame-rate motif</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="1" stop-color="#0b2239"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)" stroke="#38bdf8" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M52 78h70c30 0 48 16 48 43s-18 43-48 43H84v38H52V78Z" fill="none" stroke="url(#accent)" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M84 104v34h35c12 0 20-6 20-17s-8-17-20-17H84Z" fill="url(#accent)" opacity=".9"/>
+  <circle cx="184" cy="70" r="10" fill="#2dd4bf"/>
+  <path d="M176 188h48M176 202h34" stroke="#94a3b8" stroke-width="8" stroke-linecap="round" opacity=".65"/>
+</svg>
